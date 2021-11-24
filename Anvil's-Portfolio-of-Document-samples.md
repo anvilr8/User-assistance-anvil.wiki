@@ -9,3 +9,5 @@ Here is my documentation.
 |Sample table|
 ---|
 |sample row|
+
+![this is a test image](https://github.com/anvilr8/User-assistance-anvil/blob/main/Test.JPG)
